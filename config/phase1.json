@@ -1,0 +1,17 @@
+{
+  "schema": 1, "symbol": "BTCUSDT", "decision_minutes": 60, "forecast_hours": 4,
+  "warmup_start": "2018-01-01", "run_a_start": "2019-01-01",
+  "walk_start": "2020-01-01", "final_start": "2025-01-01",
+  "seed": 314159, "trial_count": 8, "fit_days": 730, "validation_days": 90,
+  "min_training": 30, "min_validation": 8, "shrinkage": 24,
+  "hold_minutes": 240, "entry_delay_minutes": 1, "target_r": 1.6,
+  "stop_atr": [1.25, 2.0],
+  "initial_equity": 1000, "max_open_trades": 1, "risk_cap": 15,
+  "max_leverage": 2, "max_notional": 2000, "min_notional": 100,
+  "qty_step": 0.001, "min_qty": 0.001, "daily_loss": 45,
+  "fee_perp": 0.0005, "fee_spot": 0.001, "half_spread": 0.0001,
+  "slippage": 0.0002, "funding_floor": 0.0003, "proxy_apr": 0.08,
+  "maintenance": 0.005, "liquidation_fee": 0.005, "stress_multiplier": 2,
+  "min_walk_trades": 100, "min_final_trades": 30, "max_drawdown_pct": 25,
+  "min_profitable_walk_years": 3, "concentration_count": 5, "simplicity_dollars": 5
+}
