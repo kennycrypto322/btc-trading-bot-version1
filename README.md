@@ -40,7 +40,7 @@ Use Ctrl+C to stop. Running the command again reopens the same SQLite account. A
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-Each command can be rerun after an interruption. The downloader validates and reuses monthly caches. Research checkpoints resolved examples by month and simulations by account. Four workers process independent months. Each account's decisions remain chronological. A completed frozen evaluation is reused. For a clean reproduction, use a fresh checkout and the pinned commands above.
+Each command can be rerun after an interruption. The downloader validates and reuses monthly caches. Research checkpoints resolved examples by month and simulations by account. Four workers process independent months. Each account's decisions remain chronological. A completed frozen evaluation is reused. A clean Git export using only the original raw inputs reproduced all 20 trade ledgers byte for byte, along with the forecast, equity and audit outputs. [Reproduction record](reports/phase1-bbf670646f50/reproduction.json)
 
 The default downloader selects the latest fully completed UTC day with verified trade, mark and settlement coverage. An explicit end date is inclusive. Changing the active manifest archives its predecessor under `reports/manifests/`. Supply an archived JSON path after `download --pinned` to restore it. The development-only command writes the selection before opening the final evaluation period.
 

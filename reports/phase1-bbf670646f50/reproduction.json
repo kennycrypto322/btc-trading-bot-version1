@@ -1,0 +1,24 @@
+{
+  "verified_revision": "76fe3d637748226ed2348ab007bbc9a102171539",
+  "study": "phase1-bbf670646f50",
+  "method": "Clean Git export, original Binance ZIPs and raw REST responses, empty normalized data, feature, account and paper caches.",
+  "python": "3.14.8",
+  "commands": [
+    "trader download --pinned",
+    "trader research --workers 4",
+    "trader report",
+    "trader audit"
+  ],
+  "identical_trade_ledgers": 20,
+  "matched_forecast_and_equity_exports": [
+    "forecasts.csv.gz",
+    "daily-equity.csv.gz",
+    "run-A-headline-minute-equity.csv.gz",
+    "run-B-headline-minute-equity.csv.gz"
+  ],
+  "matched_reports": [
+    "summary.json",
+    "audit.json"
+  ],
+  "freeze_sha256": "fc3ce1fac82b732743f84304b9a266564179fa7b5271857df195103d18d6c597"
+}
