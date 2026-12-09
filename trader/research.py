@@ -162,10 +162,18 @@ def research(c, workers=4, development_only=False):
                  "model": fits["perp"][final]}
     if freeze_path.exists():
         frozen = read_json(freeze_path)
-        if fingerprint(candidate) != fingerprint({k: v for k, v in frozen.items() if k != "code_revision"}):
+        if candidate != {k: v for k, v in frozen.items() if k != "code_revision"}:
             raise ValueError("Recomputed development selection differs from the frozen decision")
     else:
+        registration = model_dir/"registration.json"
+        if registration.exists():
+            registered = read_json(registration)
+            fields = {k for k in registered if k not in ("engine", "code_revision")}
+            if any(candidate[k] != registered[k] for k in fields):
+                raise ValueError("The frozen model, selection or walk-forward evidence changed")
         write_json(freeze_path, dict(candidate, code_revision=revision()))
+        # Match the repository's LF representation for portable artifact hashes.
+        atomic(freeze_path, lambda p: p.write_bytes(freeze_path.read_bytes().replace(b"\r\n", b"\n")))
     print("Frozen", selected, freeze_path, flush=True)
     if development_only:
         return sid
