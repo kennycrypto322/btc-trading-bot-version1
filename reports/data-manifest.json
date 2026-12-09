@@ -1,0 +1,3471 @@
+{
+  "schema": 1,
+  "symbol": "BTCUSDT",
+  "timezone": "UTC",
+  "unit": "UTC minute since epoch",
+  "end_day": "2026-12-08",
+  "end_exclusive": 29946240,
+  "contract_start": 26132757,
+  "mark_start": 26285038,
+  "funding": {
+    "source": "https://fapi.binance.com/fapi/v1/fundingRate",
+    "path": "funding\\26132757-29946240.json",
+    "sha256": "790a3efec81a39088390f302aaf2c03e559fd18cb0d70d58c974be55c004e0f8",
+    "rows": 7940,
+    "first_ms": 1568102400000,
+    "last_ms": 1796745600000,
+    "intervals_over_8h_1m": []
+  },
+  "months": [
+    {
+      "market": "spot",
+      "month": "2018-01",
+      "requested": [
+        25246080,
+        25290720
+      ],
+      "rows": 44515,
+      "first": "2018-01-01T00:00Z",
+      "last": "2018-01-31T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [
+          [
+            "2018-01-04T03:01Z",
+            "2018-01-04T05:06Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2018-01.zip",
+          "sha256": "9fbad8f35c0694a2aca3552ccc9da73d95ccf1546dd4e4c67fcc8a3707d80a90"
+        },
+        {
+          "url": "https://data-api.binance.vision/api/v3/klines",
+          "begin": "2018-01-04T03:01Z",
+          "end_exclusive": "2018-01-04T05:06Z",
+          "raw_pages_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "local_sha256": "f934412ac7e3119b8ab774d4f75d8267e26d7797e9838e10164cd8fa8a1ef673"
+    },
+    {
+      "market": "spot",
+      "month": "2018-02",
+      "requested": [
+        25290720,
+        25331040
+      ],
+      "rows": 38260,
+      "first": "2018-02-01T00:00Z",
+      "last": "2018-02-28T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [
+          [
+            "2018-02-08T00:29Z",
+            "2018-02-09T10:00Z"
+          ],
+          [
+            "2018-02-10T06:00Z",
+            "2018-02-10T06:15Z"
+          ],
+          [
+            "2018-02-11T04:01Z",
+            "2018-02-11T04:35Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2018-02.zip",
+          "sha256": "131667f0d4ff73685852d84a406e07f8a3fdf7037798b1bdb0519e7e987e19ad",
+          "off_grid_rejected": [
+            {
+              "count": 1201,
+              "first_raw": 1518170354789,
+              "last_raw": 1518242354789
+            }
+          ]
+        },
+        {
+          "url": "https://data-api.binance.vision/api/v3/klines",
+          "begin": "2018-02-08T00:29Z",
+          "end_exclusive": "2018-02-10T06:15Z",
+          "raw_pages_sha256": "84b5618020030e91ede97843e66193493f9da7beea241bf41b662fa0b21d090c",
+          "off_grid_rejected": []
+        },
+        {
+          "url": "https://data-api.binance.vision/api/v3/klines",
+          "begin": "2018-02-11T04:01Z",
+          "end_exclusive": "2018-02-11T04:35Z",
+          "raw_pages_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "ce10927343b794c4ddf50bb4be0f583ab647c33ec0b6cc97555638b982e11694"
+    },
+    {
+      "market": "spot",
+      "month": "2018-03",
+      "requested": [
+        25331040,
+        25375680
+      ],
+      "rows": 44640,
+      "first": "2018-03-01T00:00Z",
+      "last": "2018-03-31T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2018-03.zip",
+          "sha256": "48cd88c26da0b9ebd16e2a474a957d066053475cca17bac0922103873614dd5a"
+        }
+      ],
+      "local_sha256": "5f9a67528e294fe4170f6cb0f720c96d48d41deeb3297fdf90eb7351960da2b9"
+    },
+    {
+      "market": "spot",
+      "month": "2018-04",
+      "requested": [
+        25375680,
+        25418880
+      ],
+      "rows": 43200,
+      "first": "2018-04-01T00:00Z",
+      "last": "2018-04-30T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2018-04.zip",
+          "sha256": "13d5b16dd1fcbd7a2f03c911fb6624351812756cb0826b52281b2f08db6f6b36"
+        }
+      ],
+      "local_sha256": "2b524516b88e3d73beecfdb0da3623e8cb9c042e6658c32f3f4884ff8c4c3f88"
+    },
+    {
+      "market": "spot",
+      "month": "2018-05",
+      "requested": [
+        25418880,
+        25463520
+      ],
+      "rows": 44640,
+      "first": "2018-05-01T00:00Z",
+      "last": "2018-05-31T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2018-05.zip",
+          "sha256": "80c181ac104619d0a89209a2b38831aa91147140b728f736b356853555c78dfd"
+        }
+      ],
+      "local_sha256": "78088db8675b033f295fc4aca7a2656b12d4a9538d31e55d1a758d1a6f585c48"
+    },
+    {
+      "market": "spot",
+      "month": "2018-06",
+      "requested": [
+        25463520,
+        25506720
+      ],
+      "rows": 42495,
+      "first": "2018-06-01T00:00Z",
+      "last": "2018-06-30T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [
+          [
+            "2018-06-26T02:00Z",
+            "2018-06-26T12:00Z"
+          ],
+          [
+            "2018-06-27T13:00Z",
+            "2018-06-27T14:45Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2018-06.zip",
+          "sha256": "37645243b11525adb1fb04c64cfd03ba64407d488640a9c94aadac145b1e2c85"
+        },
+        {
+          "url": "https://data-api.binance.vision/api/v3/klines",
+          "begin": "2018-06-26T02:00Z",
+          "end_exclusive": "2018-06-26T12:00Z",
+          "raw_pages_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        {
+          "url": "https://data-api.binance.vision/api/v3/klines",
+          "begin": "2018-06-27T13:00Z",
+          "end_exclusive": "2018-06-27T14:45Z",
+          "raw_pages_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "local_sha256": "69166cf1aa5b6b545cbae4f347d02a8b90018e4e76d323f8e344a89292376b82"
+    },
+    {
+      "market": "spot",
+      "month": "2018-07",
+      "requested": [
+        25506720,
+        25551360
+      ],
+      "rows": 44183,
+      "first": "2018-07-01T00:00Z",
+      "last": "2018-07-31T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [
+          [
+            "2018-07-04T00:23Z",
+            "2018-07-04T08:00Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2018-07.zip",
+          "sha256": "84e642279217d5577111c0ea8800a9a14439582c2c9860369f1adcdcb7a5f83e"
+        },
+        {
+          "url": "https://data-api.binance.vision/api/v3/klines",
+          "begin": "2018-07-04T00:23Z",
+          "end_exclusive": "2018-07-04T08:00Z",
+          "raw_pages_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "local_sha256": "0fe70b4d4f2cd27e2813d4f841d427e3ca16847179758442572ebf925250e411"
+    },
+    {
+      "market": "spot",
+      "month": "2018-08",
+      "requested": [
+        25551360,
+        25596000
+      ],
+      "rows": 44640,
+      "first": "2018-08-01T00:00Z",
+      "last": "2018-08-31T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2018-08.zip",
+          "sha256": "9590e63677c5db65d02a698543087fa38a51084369ccceaa7251fe107a8db080"
+        }
+      ],
+      "local_sha256": "a7d1aab38abf8f0189fc71485940893d1b9278e1a9ab820792ec5b4923e5293c"
+    },
+    {
+      "market": "spot",
+      "month": "2018-09",
+      "requested": [
+        25596000,
+        25639200
+      ],
+      "rows": 43200,
+      "first": "2018-09-01T00:00Z",
+      "last": "2018-09-30T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2018-09.zip",
+          "sha256": "487853790000fb2be2a45588d9ffe69c9877e3a982d674c9831aaa3b8ffe83f3"
+        }
+      ],
+      "local_sha256": "30aea630edb8479389d948098c4ecab02a603dd3d733138cf27b711c8026908b"
+    },
+    {
+      "market": "spot",
+      "month": "2018-10",
+      "requested": [
+        25639200,
+        25683840
+      ],
+      "rows": 44430,
+      "first": "2018-10-01T00:00Z",
+      "last": "2018-10-31T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [
+          [
+            "2018-10-19T06:00Z",
+            "2018-10-19T09:30Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2018-10.zip",
+          "sha256": "566429da1b107e73e18af6c865bf23c8ae9dd049d24be36b45da3d36874366e0"
+        },
+        {
+          "url": "https://data-api.binance.vision/api/v3/klines",
+          "begin": "2018-10-19T06:00Z",
+          "end_exclusive": "2018-10-19T09:30Z",
+          "raw_pages_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "local_sha256": "8867139f14660db2044b057998f4732e9ade005a1dc7b77798ce3d68fae85503"
+    },
+    {
+      "market": "spot",
+      "month": "2018-11",
+      "requested": [
+        25683840,
+        25727040
+      ],
+      "rows": 42780,
+      "first": "2018-11-01T00:00Z",
+      "last": "2018-11-30T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [
+          [
+            "2018-11-14T02:00Z",
+            "2018-11-14T09:00Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2018-11.zip",
+          "sha256": "930aa36136ca5f814fcd16765feb637d6e56f16c080f32291a207d0ae66b6572"
+        },
+        {
+          "url": "https://data-api.binance.vision/api/v3/klines",
+          "begin": "2018-11-14T02:00Z",
+          "end_exclusive": "2018-11-14T09:00Z",
+          "raw_pages_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "f92d07bb5e3853d6e4903bbe1abbaa7d9ba012f10fb63c8540f5e5197a498501"
+    },
+    {
+      "market": "spot",
+      "month": "2018-12",
+      "requested": [
+        25727040,
+        25771680
+      ],
+      "rows": 44640,
+      "first": "2018-12-01T00:00Z",
+      "last": "2018-12-31T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2018-12.zip",
+          "sha256": "9000ed4af64f13ad7c13020fda026154c57006de99f6d4c91ea7fc35b1978903"
+        }
+      ],
+      "local_sha256": "a9221231e00bccaa068a57a55d042ba96d4c69a9062d6a1b6c84ed115d07e265"
+    },
+    {
+      "market": "spot",
+      "month": "2019-01",
+      "requested": [
+        25771680,
+        25816320
+      ],
+      "rows": 44640,
+      "first": "2019-01-01T00:00Z",
+      "last": "2019-01-31T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2019-01.zip",
+          "sha256": "08dd2f7306258d1b9fd0b9fc00ee807c1c96e9803c74c78c00a0072bfc826728"
+        }
+      ],
+      "local_sha256": "b0bca17edcec7d301352f24d01f447d8e78e1271dabba951943926189710d6d4"
+    },
+    {
+      "market": "spot",
+      "month": "2019-02",
+      "requested": [
+        25816320,
+        25856640
+      ],
+      "rows": 40320,
+      "first": "2019-02-01T00:00Z",
+      "last": "2019-02-28T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2019-02.zip",
+          "sha256": "5ef0c96cb6f7cadb70cdceeb190ac350bf605dcde3930cdb3cc8942dc0ac98bc"
+        }
+      ],
+      "local_sha256": "cfe6a7b825e1337b79c2e9911176b0b7a51554ab1068205be878d18ea60de925"
+    },
+    {
+      "market": "spot",
+      "month": "2019-03",
+      "requested": [
+        25856640,
+        25901280
+      ],
+      "rows": 44280,
+      "first": "2019-03-01T00:00Z",
+      "last": "2019-03-31T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [
+          [
+            "2019-03-12T02:00Z",
+            "2019-03-12T08:00Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2019-03.zip",
+          "sha256": "30f0b1d9a47950ced20f62045291669f984a55552181769ff3f1df8433a93e09"
+        },
+        {
+          "url": "https://data-api.binance.vision/api/v3/klines",
+          "begin": "2019-03-12T02:00Z",
+          "end_exclusive": "2019-03-12T08:00Z",
+          "raw_pages_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "21cd0740a4127290db9f17949badc6e3dc511fbcc61fc3a17e69854a747782c5"
+    },
+    {
+      "market": "spot",
+      "month": "2019-04",
+      "requested": [
+        25901280,
+        25944480
+      ],
+      "rows": 43200,
+      "first": "2019-04-01T00:00Z",
+      "last": "2019-04-30T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2019-04.zip",
+          "sha256": "617647d93837bc5a9a4866c089b87b21f9780d479dece0f623e8354be36216fe"
+        }
+      ],
+      "local_sha256": "36ae3b97a4492ab2b15b6e39389a17e4fdaa52eb05ffa72b3e3466e30648b5d2"
+    },
+    {
+      "market": "spot",
+      "month": "2019-05",
+      "requested": [
+        25944480,
+        25989120
+      ],
+      "rows": 44040,
+      "first": "2019-05-01T00:00Z",
+      "last": "2019-05-31T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [
+          [
+            "2019-05-15T03:00Z",
+            "2019-05-15T13:00Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2019-05.zip",
+          "sha256": "7a32f26d7f878332384dc61dde639e49c5007c2b45d6bc360b0bec37817baa08"
+        },
+        {
+          "url": "https://data-api.binance.vision/api/v3/klines",
+          "begin": "2019-05-15T03:00Z",
+          "end_exclusive": "2019-05-15T13:00Z",
+          "raw_pages_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "dfe6e7cdf6bea2021b153548aae7d45c06342fe34801101777a2b27f6cb8435c"
+    },
+    {
+      "market": "spot",
+      "month": "2019-06",
+      "requested": [
+        25989120,
+        26032320
+      ],
+      "rows": 43139,
+      "first": "2019-06-01T00:00Z",
+      "last": "2019-06-30T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [
+          [
+            "2019-06-07T21:14Z",
+            "2019-06-07T22:15Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2019-06.zip",
+          "sha256": "8c7acbfa0d71c87f6ba965e8d62ec83b258b4a3aaab9a8c17f708ece35214a1a"
+        },
+        {
+          "url": "https://data-api.binance.vision/api/v3/klines",
+          "begin": "2019-06-07T21:14Z",
+          "end_exclusive": "2019-06-07T22:15Z",
+          "raw_pages_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "cd3a1bd10edd8d8e04412a486ef4f38cd9fbb3d284be200443baef061645aa97"
+    },
+    {
+      "market": "spot",
+      "month": "2019-07",
+      "requested": [
+        26032320,
+        26076960
+      ],
+      "rows": 44640,
+      "first": "2019-07-01T00:00Z",
+      "last": "2019-07-31T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2019-07.zip",
+          "sha256": "f907354d0d2ce079c828d1654093729b4e571b4e1134159bf8f9a023ba955739"
+        }
+      ],
+      "local_sha256": "6dbb039d85138c02e1625a8d6618f1f52a60b65c7a43507003cfb81319beff19"
+    },
+    {
+      "market": "spot",
+      "month": "2019-08",
+      "requested": [
+        26076960,
+        26121600
+      ],
+      "rows": 44160,
+      "first": "2019-08-01T00:00Z",
+      "last": "2019-08-31T23:59Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [
+          [
+            "2019-08-15T02:00Z",
+            "2019-08-15T10:00Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2019-08.zip",
+          "sha256": "367c5ece72129de80347c34bbd24e6f5f868711ce66b0a830c6945c4259e7d33"
+        },
+        {
+          "url": "https://data-api.binance.vision/api/v3/klines",
+          "begin": "2019-08-15T02:00Z",
+          "end_exclusive": "2019-08-15T10:00Z",
+          "raw_pages_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "53e47b28cd7be5ed71eac9c39aa81b9a23462f7be126ad0892b835f4e9fc300f"
+    },
+    {
+      "market": "spot",
+      "month": "2019-09",
+      "requested": [
+        26121600,
+        26132757
+      ],
+      "rows": 11157,
+      "first": "2019-09-01T00:00Z",
+      "last": "2019-09-08T17:56Z",
+      "duplicates": {
+        "klines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2019-09.zip",
+          "sha256": "6bed8bcf250caedf243cd890cdffd93b6266e7f3007a8bb7e6d13b95a15645f1"
+        }
+      ],
+      "local_sha256": "6861206a519fe937be19c3fa2fe7147e83b8bd0218484fc108a0486d3893fcda"
+    },
+    {
+      "market": "perp",
+      "month": "2019-09",
+      "requested": [
+        26132757,
+        26164800
+      ],
+      "rows": 32042,
+      "first": "2019-09-08T17:57Z",
+      "last": "2019-09-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [
+          [
+            "2019-09-08T19:00Z",
+            "2019-09-08T19:01Z"
+          ]
+        ],
+        "markPriceKlines": [
+          [
+            "2019-09-08T17:57Z",
+            "2019-10-01T00:00Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://fapi.binance.com/fapi/v1/klines",
+          "begin": "2019-09-08T17:57Z",
+          "end_exclusive": "2019-10-01T00:00Z",
+          "raw_pages_sha256": "9a60b62f87b49716fda2bdd7beb55f00337f8f9fd9bb76e90d0f2dcc895e478a",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "e761c168a4edd3ca68e2cdf0e44b4f6c8000273daa43e82792ed8ff626306cd3"
+    },
+    {
+      "market": "perp",
+      "month": "2019-10",
+      "requested": [
+        26164800,
+        26209440
+      ],
+      "rows": 44640,
+      "first": "2019-10-01T00:00Z",
+      "last": "2019-10-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": [
+          [
+            "2019-10-01T00:00Z",
+            "2019-11-01T00:00Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://fapi.binance.com/fapi/v1/klines",
+          "begin": "2019-10-01T00:00Z",
+          "end_exclusive": "2019-11-01T00:00Z",
+          "raw_pages_sha256": "9193bed790b4a99f5bba618f54e7d7633aabde487912874e9674bbb6679f36b4",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "5010a2cd3eef4c5cb29b96ce4512080379391d7bd5866f2e1c9723f8694caaa8"
+    },
+    {
+      "market": "perp",
+      "month": "2019-11",
+      "requested": [
+        26209440,
+        26252640
+      ],
+      "rows": 43200,
+      "first": "2019-11-01T00:00Z",
+      "last": "2019-11-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": [
+          [
+            "2019-11-01T00:00Z",
+            "2019-12-01T00:00Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://fapi.binance.com/fapi/v1/klines",
+          "begin": "2019-11-01T00:00Z",
+          "end_exclusive": "2019-12-01T00:00Z",
+          "raw_pages_sha256": "55bfffc189f2a13bc534ced2af9efa9a25ab7b6fe92b34a2730abf4a549b4e97",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "459e28da7dec3dce547f873c334c9eb065f54dab501a934ec81c5f11c1da106e"
+    },
+    {
+      "market": "perp",
+      "month": "2019-12",
+      "requested": [
+        26252640,
+        26297280
+      ],
+      "rows": 44640,
+      "first": "2019-12-01T00:00Z",
+      "last": "2019-12-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": [
+          [
+            "2019-12-01T00:00Z",
+            "2019-12-23T11:58Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://fapi.binance.com/fapi/v1/klines",
+          "begin": "2019-12-01T00:00Z",
+          "end_exclusive": "2020-01-01T00:00Z",
+          "raw_pages_sha256": "34ffc63be95683dbc26e826d8868bc7603231d3b46317add9c0584fc213d6d57",
+          "off_grid_rejected": []
+        },
+        {
+          "url": "https://fapi.binance.com/fapi/v1/markPriceKlines",
+          "begin": "2019-12-23T11:58Z",
+          "end_exclusive": "2020-01-01T00:00Z",
+          "raw_pages_sha256": "5b9497023ba8dc4ef2585741e717ef27df8de1b3c49c7d3d7d20c8cc0f38433c",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "a32c764861f28706fcdfac1f109437a991c1a3f999e673b1c5c0a2f357ffdd99"
+    },
+    {
+      "market": "perp",
+      "month": "2020-01",
+      "requested": [
+        26297280,
+        26341920
+      ],
+      "rows": 44640,
+      "first": "2020-01-01T00:00Z",
+      "last": "2020-01-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": [
+          [
+            "2020-01-19T13:09Z",
+            "2020-01-19T13:38Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2020-01.zip",
+          "sha256": "b4e13ea185ba96c413ac9167cfbb6e238eb5eae119a7a77f41f4c61c5e099d03"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2020-01.zip",
+          "sha256": "04a7ae26d01cdcc75edb917fafba70f2b2b026a64ce2e66d25dc7cef0f722531"
+        },
+        {
+          "url": "https://fapi.binance.com/fapi/v1/markPriceKlines",
+          "begin": "2020-01-19T13:09Z",
+          "end_exclusive": "2020-01-19T13:38Z",
+          "raw_pages_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "f1b9a3ea4afd37fc7a9e25a94bb29be2527886747d26108e1908179cef2eaafa"
+    },
+    {
+      "market": "perp",
+      "month": "2020-02",
+      "requested": [
+        26341920,
+        26383680
+      ],
+      "rows": 41760,
+      "first": "2020-02-01T00:00Z",
+      "last": "2020-02-29T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2020-02.zip",
+          "sha256": "f32b20168ea590cd7d04a2995bc5ec500ea06331c8174f7fd14f29c1078e5ed2"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2020-02.zip",
+          "sha256": "8e99768235c8bd120ee25e7020ad3106488440eb41bbabe2935324dc1632a3db"
+        }
+      ],
+      "local_sha256": "bb1f941d8ed41923e3b07d951eba41e9cfbe827c77263417f62a8743a0f3fd01"
+    },
+    {
+      "market": "perp",
+      "month": "2020-03",
+      "requested": [
+        26383680,
+        26428320
+      ],
+      "rows": 44640,
+      "first": "2020-03-01T00:00Z",
+      "last": "2020-03-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2020-03.zip",
+          "sha256": "15790b4b031cbc5f59cae30e523fb8341588d279fe3839ba1224c7fe8a6bc929"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2020-03.zip",
+          "sha256": "93d4d8ca217dbd21e0079448e324e906df835e4e552b1256a55de768f8da8588"
+        }
+      ],
+      "local_sha256": "85ff0f758175489c672e95a9cd480264b7b191b6993dc95d6eca0f1881439ba0"
+    },
+    {
+      "market": "perp",
+      "month": "2020-04",
+      "requested": [
+        26428320,
+        26471520
+      ],
+      "rows": 43200,
+      "first": "2020-04-01T00:00Z",
+      "last": "2020-04-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2020-04.zip",
+          "sha256": "f45228183c21030fc3a787109eada99187d9ba8c4d5d7ea5c178967150fa7467"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2020-04.zip",
+          "sha256": "1999cc84238930a1d2b85eafbcbd60a62257b6bb8744ee737d8a5e8c56e16532"
+        }
+      ],
+      "local_sha256": "829974fff9431512080dcb1840873d1370eb8cf47af39d25dac3965fb2d86188"
+    },
+    {
+      "market": "perp",
+      "month": "2020-05",
+      "requested": [
+        26471520,
+        26516160
+      ],
+      "rows": 44640,
+      "first": "2020-05-01T00:00Z",
+      "last": "2020-05-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2020-05.zip",
+          "sha256": "bc5bdae217f9ef6a32ffcc7653e3d45e007a2d9b2e93b752bdc7805254446821"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2020-05.zip",
+          "sha256": "8fa6f2fc5fc1d710e2ee27e409e0ac7fa4deab05a66739825aa0d8c9e1dfa098"
+        }
+      ],
+      "local_sha256": "275bff6350daa879d31563e9e112e575ce2461fa08168e49f54265f43ee3c335"
+    },
+    {
+      "market": "perp",
+      "month": "2020-06",
+      "requested": [
+        26516160,
+        26559360
+      ],
+      "rows": 43200,
+      "first": "2020-06-01T00:00Z",
+      "last": "2020-06-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2020-06.zip",
+          "sha256": "91f18492445c0a9609d70bd4603c73c8588a88c06105ade34082417f8b2e7e6d"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2020-06.zip",
+          "sha256": "823896788de2a12ef2cfbb73f9a40f8a641272b5967b4f607355feae794779dc"
+        }
+      ],
+      "local_sha256": "96a4c78a08de30aa36a7efd2465c56ee83fa9505d5a2af3558d2ed1ee1377b31"
+    },
+    {
+      "market": "perp",
+      "month": "2020-07",
+      "requested": [
+        26559360,
+        26604000
+      ],
+      "rows": 44640,
+      "first": "2020-07-01T00:00Z",
+      "last": "2020-07-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2020-07.zip",
+          "sha256": "4cb7dcf6e1adb17e8ab8787c459f3f645b7070633f530485f0f93dd45a9de693"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2020-07.zip",
+          "sha256": "b8ee8e08290ceeac9fddbb57217ff3d920e505cc4aea1a24c79940cad745a17b"
+        }
+      ],
+      "local_sha256": "3c6ffd343ddb2a1b8c5b212b2fcf40c699a3baec70e888ce791eb9d6f3e8f3f4"
+    },
+    {
+      "market": "perp",
+      "month": "2020-08",
+      "requested": [
+        26604000,
+        26648640
+      ],
+      "rows": 44640,
+      "first": "2020-08-01T00:00Z",
+      "last": "2020-08-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2020-08.zip",
+          "sha256": "7596de0f26df44d782713475f97af34f27a287faf084c73bdcc61819215b060a"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2020-08.zip",
+          "sha256": "ea98a513d0a77dd4598b12b2df757a24879ef33574616ac5f9c82af1b058e21b"
+        }
+      ],
+      "local_sha256": "c85d17c6418ad706b50e698eedcbccdcac4da0edc6ee486c2fbfdfd62d49a9ba"
+    },
+    {
+      "market": "perp",
+      "month": "2020-09",
+      "requested": [
+        26648640,
+        26691840
+      ],
+      "rows": 43200,
+      "first": "2020-09-01T00:00Z",
+      "last": "2020-09-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2020-09.zip",
+          "sha256": "9f2d575ffc17a14320bc08a99d51a5580fd7f058f1495cfec598fbbd959792c2"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2020-09.zip",
+          "sha256": "491e3ec2b9aa21eef52c8206567bfb23b351ceba3052c5f80ad02c930f75a1f7"
+        }
+      ],
+      "local_sha256": "ff4712738b2feab4b1acce8819d725975f4391bc6cdf34c8369fdc1d26a883b3"
+    },
+    {
+      "market": "perp",
+      "month": "2020-10",
+      "requested": [
+        26691840,
+        26736480
+      ],
+      "rows": 44640,
+      "first": "2020-10-01T00:00Z",
+      "last": "2020-10-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2020-10.zip",
+          "sha256": "f35bc01dc1bba142c87033b33055c34a0ba37c2a2abd6c115af6a9c4f238dd03"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2020-10.zip",
+          "sha256": "93b2a35009518db9fb7572b41dd0efe3a94d867606d6633c1f4f502f9a7c1323"
+        }
+      ],
+      "local_sha256": "c72df8a30b96196a769177cc78c216dd46614e6133b1bba8df8ba96b449d6939"
+    },
+    {
+      "market": "perp",
+      "month": "2020-11",
+      "requested": [
+        26736480,
+        26779680
+      ],
+      "rows": 43200,
+      "first": "2020-11-01T00:00Z",
+      "last": "2020-11-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2020-11.zip",
+          "sha256": "8eb55b2a547c35d792f88186168774804346426b82289bc9b1633406c0ff9e40"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2020-11.zip",
+          "sha256": "2a7816860dbb997d9a5adf12b93d32678c0e92611e580327bd9b10fb47079436"
+        }
+      ],
+      "local_sha256": "bbcbedb8ba7ef21f2b2028730309662d8a25e1c4098d5feabbbca1016dee9300"
+    },
+    {
+      "market": "perp",
+      "month": "2020-12",
+      "requested": [
+        26779680,
+        26824320
+      ],
+      "rows": 44640,
+      "first": "2020-12-01T00:00Z",
+      "last": "2020-12-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": [
+          [
+            "2020-12-17T07:32Z",
+            "2020-12-17T07:56Z"
+          ]
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2020-12.zip",
+          "sha256": "72cfa1e9aeb851871af0168eb7ee22d334b5efb3aa4a76d7382754dac5e885d8"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2020-12.zip",
+          "sha256": "cd3edb99a29714eab9f0b128c23a965b562e08170f4e1b95cce3486d5fde0740"
+        },
+        {
+          "url": "https://fapi.binance.com/fapi/v1/markPriceKlines",
+          "begin": "2020-12-17T07:32Z",
+          "end_exclusive": "2020-12-17T07:56Z",
+          "raw_pages_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "798f4f4495b8322e949ee054e238e772d7ef554f417c61baaec7dd15883398aa"
+    },
+    {
+      "market": "perp",
+      "month": "2021-01",
+      "requested": [
+        26824320,
+        26868960
+      ],
+      "rows": 44640,
+      "first": "2021-01-01T00:00Z",
+      "last": "2021-01-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2021-01.zip",
+          "sha256": "ba7aeda6a99e0828b39da1b0605aaefcb40882fe9d44034598c4404f8a07783f"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2021-01.zip",
+          "sha256": "883021211d84d5d0996bb6c946e82163b508d02f7e7d53e50c399f4622f4a3dc"
+        }
+      ],
+      "local_sha256": "e0b7f237211cfb7e3bbd7b76f8f8c267b502994cdf501347de7b9676d9f40c2f"
+    },
+    {
+      "market": "perp",
+      "month": "2021-02",
+      "requested": [
+        26868960,
+        26909280
+      ],
+      "rows": 40320,
+      "first": "2021-02-01T00:00Z",
+      "last": "2021-02-28T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2021-02.zip",
+          "sha256": "0a270f354b15b053824a7bb87c652aa95acb4a255fc968fe0a24bdc9e785223e"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2021-02.zip",
+          "sha256": "b090f44eb2b24486e89c387db83533f309800aa44931d73964bfc211846205bf"
+        }
+      ],
+      "local_sha256": "ad3d8da765b1a13e78988447d8318626ae947a694ac451ff15716c6b2087d3b5"
+    },
+    {
+      "market": "perp",
+      "month": "2021-03",
+      "requested": [
+        26909280,
+        26953920
+      ],
+      "rows": 44640,
+      "first": "2021-03-01T00:00Z",
+      "last": "2021-03-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2021-03.zip",
+          "sha256": "15a2676410d5104fac1ea15f7302addbf4d0de14f6db8ce10a4930c3f5d5e7fa"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2021-03.zip",
+          "sha256": "6e25031ed12e52dbd7ddc854e829e9c53df4c1fd621eda00db18ad3cc6c4b439"
+        }
+      ],
+      "local_sha256": "518e24399a62a2079317610bd57829f65ded1b8f088a64459291e7557986c712"
+    },
+    {
+      "market": "perp",
+      "month": "2021-04",
+      "requested": [
+        26953920,
+        26997120
+      ],
+      "rows": 43200,
+      "first": "2021-04-01T00:00Z",
+      "last": "2021-04-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2021-04.zip",
+          "sha256": "d957fcde82f9b5a9a05264a9602e5deae03472aa0d424ddb0f27a04e58723217"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2021-04.zip",
+          "sha256": "8f8067c9b653c09fad49545daf1e3438190ec59ad8582b9f52f8395cee038c6a"
+        }
+      ],
+      "local_sha256": "0540648f5742d164abb823a88d9602543f339a657cd0055b1384406026704e0f"
+    },
+    {
+      "market": "perp",
+      "month": "2021-05",
+      "requested": [
+        26997120,
+        27041760
+      ],
+      "rows": 44640,
+      "first": "2021-05-01T00:00Z",
+      "last": "2021-05-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2021-05.zip",
+          "sha256": "dcf7c567cbde49a5e564b29f01be95e28d32f12cb68c40b2a14da75930187dc8"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2021-05.zip",
+          "sha256": "9f5a9515e9ee59519cdce2d8b6ea2a81a21fe377ad524214a292cc51a1d55482"
+        }
+      ],
+      "local_sha256": "54dbc6b505aa7f101b41d93ca9440fda452199428e7461c7209d7c7b2d18feb5"
+    },
+    {
+      "market": "perp",
+      "month": "2021-06",
+      "requested": [
+        27041760,
+        27084960
+      ],
+      "rows": 43200,
+      "first": "2021-06-01T00:00Z",
+      "last": "2021-06-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2021-06.zip",
+          "sha256": "a640c7f935a1136d2f65f28f9606f0e063185c500f982aec273bb2ed3f61bfc5"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2021-06.zip",
+          "sha256": "0bb4c8f4bfb11d662095277164bd6dbf645d8ef4470786f07be8342f4ccc52fd"
+        }
+      ],
+      "local_sha256": "2bf03d3c9ae99e47f6d51bf6a78034785735a9fa610c48a77ad035a17c34bbaa"
+    },
+    {
+      "market": "perp",
+      "month": "2021-07",
+      "requested": [
+        27084960,
+        27129600
+      ],
+      "rows": 44640,
+      "first": "2021-07-01T00:00Z",
+      "last": "2021-07-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2021-07.zip",
+          "sha256": "1367b5cd230474b0ecc6031b9e18cffe66e011c8fdd01c3325985a39c5d5ed48"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2021-07.zip",
+          "sha256": "f803d5e91d9a932bee0b816abc7c6fdedcd9cf9c327474b195ef72d0c9693a06"
+        },
+        {
+          "url": "https://fapi.binance.com/fapi/v1/markPriceKlines",
+          "begin": "2021-07-01T00:00Z",
+          "end_exclusive": "2021-07-02T00:00Z",
+          "raw_pages_sha256": "3edd191301d2f0bdae626124c91b0c7e2d48a1bbb790de6b963c248fb91145d1",
+          "off_grid_rejected": []
+        },
+        {
+          "url": "https://fapi.binance.com/fapi/v1/markPriceKlines",
+          "begin": "2021-07-24T00:00Z",
+          "end_exclusive": "2021-07-28T00:00Z",
+          "raw_pages_sha256": "71a82eddec7849c9b48119303dbb4dbe4b2eb9955fe60e4216fb82dd23fc55bb",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "b7c2b20399dcc866f3320e0bd694a1c6499d70e5ed9235e59c7ae125158c5ca8"
+    },
+    {
+      "market": "perp",
+      "month": "2021-08",
+      "requested": [
+        27129600,
+        27174240
+      ],
+      "rows": 44640,
+      "first": "2021-08-01T00:00Z",
+      "last": "2021-08-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2021-08.zip",
+          "sha256": "a864bdf38c9d06b7a6a1dc07c5593bbe7387cec3b869e9ebee020da053d94f37"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2021-08.zip",
+          "sha256": "a4dd146ec0ef0f17f63940e3f32a22433fa9e093856f4ebfb8b9c12f0dccdec0"
+        }
+      ],
+      "local_sha256": "5bc4d9afaaceaa4de4953d0b581c89b21d0ee2451f93aede487c6951ade60da1"
+    },
+    {
+      "market": "perp",
+      "month": "2021-09",
+      "requested": [
+        27174240,
+        27217440
+      ],
+      "rows": 43200,
+      "first": "2021-09-01T00:00Z",
+      "last": "2021-09-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2021-09.zip",
+          "sha256": "6e7bbfe650e6c56e189e78d521b3714feffd38468d1268b706a6626737326676"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2021-09.zip",
+          "sha256": "70167cdb73095e89095038631e94f0629c453abb45a6e9f8f6de0f7429ec4723"
+        }
+      ],
+      "local_sha256": "5dcad5a18dfc14e520f0a0f6202a6b255bb5c9d63cf6b480155c8d8605c11638"
+    },
+    {
+      "market": "perp",
+      "month": "2021-10",
+      "requested": [
+        27217440,
+        27262080
+      ],
+      "rows": 44640,
+      "first": "2021-10-01T00:00Z",
+      "last": "2021-10-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2021-10.zip",
+          "sha256": "4b78dd0174890c975effca2ed078163d6e9b4f7437f692e2c430c724b7eafc24"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2021-10.zip",
+          "sha256": "4301f4ae15eec9c9ae241b973ddda311e964fb3c87eeb2f8c4d8c26e7b10c507"
+        }
+      ],
+      "local_sha256": "3351aec729249f8bcef7027ec34fa088745206c9fc69a10cd8348c93c41172e6"
+    },
+    {
+      "market": "perp",
+      "month": "2021-11",
+      "requested": [
+        27262080,
+        27305280
+      ],
+      "rows": 43200,
+      "first": "2021-11-01T00:00Z",
+      "last": "2021-11-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2021-11.zip",
+          "sha256": "67da3342f014166d2af97321599e0011453c4bd5a9282ef12c1a6131efd12993"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2021-11.zip",
+          "sha256": "48b6337e60328c2a48c8664198b0ce01700a7aa3208d86c7eb0035edb06faa53"
+        }
+      ],
+      "local_sha256": "451e879289f659f15c7032f26ce9ed1e021cbec6b506ba65f01ceb77fe10e16a"
+    },
+    {
+      "market": "perp",
+      "month": "2021-12",
+      "requested": [
+        27305280,
+        27349920
+      ],
+      "rows": 44640,
+      "first": "2021-12-01T00:00Z",
+      "last": "2021-12-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2021-12.zip",
+          "sha256": "c905c5c8ff36d0dfac3a0581225ab305f72d1e11e634953d8d3a136161d10956"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2021-12.zip",
+          "sha256": "b7d4014d14c149012c7b64423f1a683ab0364269945e02c1789dcdbe44ebce61"
+        }
+      ],
+      "local_sha256": "a7b3b3b81149350e605bf2d3530f8989304043869ce6895e3fddb449840c15cf"
+    },
+    {
+      "market": "perp",
+      "month": "2022-01",
+      "requested": [
+        27349920,
+        27394560
+      ],
+      "rows": 44640,
+      "first": "2022-01-01T00:00Z",
+      "last": "2022-01-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2022-01.zip",
+          "sha256": "9cdbcf68903434c850f9bec60d8174c2cfd105dd24a7566965b442ec15124e04"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-01.zip",
+          "sha256": "620ec2bfdaed255236b7daa113488a4b2eada7bf3384b1fe640d40dd85d9c4bb"
+        }
+      ],
+      "local_sha256": "051b465887551feb2ebf4db767871faa0a924a95cddf8e212d7bb4e75eddaf6c"
+    },
+    {
+      "market": "perp",
+      "month": "2022-02",
+      "requested": [
+        27394560,
+        27434880
+      ],
+      "rows": 40320,
+      "first": "2022-02-01T00:00Z",
+      "last": "2022-02-28T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2022-02.zip",
+          "sha256": "63672d552f98ec125ac4d90d82154313fb9832b7e1aaed196101816bd61bfb89"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-02.zip",
+          "sha256": "9554d65c02469ef76ba92b7e8646d2ab606238ca83f23b73957a44c78c7674fd"
+        }
+      ],
+      "local_sha256": "1cfe7a01b2e07d44398b3998c7e9bbfab6d61558440495baf1121fcadffd0549"
+    },
+    {
+      "market": "perp",
+      "month": "2022-03",
+      "requested": [
+        27434880,
+        27479520
+      ],
+      "rows": 44640,
+      "first": "2022-03-01T00:00Z",
+      "last": "2022-03-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2022-03.zip",
+          "sha256": "4532faf2f92d205fac79b7d25327d2045843b60a4494e00b0962e6b7f028bc06"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-03.zip",
+          "sha256": "8cc7cd5451a9c9eaef4a82cb80ef96cabda957fb64943b3620e19bb467d71f49"
+        }
+      ],
+      "local_sha256": "fee62fa4bf7540b7c0aa0a48a09e9941632c3044fb7946f834a49ba3ef9c4b7b"
+    },
+    {
+      "market": "perp",
+      "month": "2022-04",
+      "requested": [
+        27479520,
+        27522720
+      ],
+      "rows": 43200,
+      "first": "2022-04-01T00:00Z",
+      "last": "2022-04-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2022-04.zip",
+          "sha256": "0f509e296da62eed5f4e903507ced0de9738ea96a7a885e76dd2394b8049e689"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-04.zip",
+          "sha256": "89d70dc94e4336f71380497008dd3de4831c8eb2b0cf25aa139c042204efb67c"
+        }
+      ],
+      "local_sha256": "75366566543f7454b86d80b841307bd26506c19cebe159c48e9de7082f7af979"
+    },
+    {
+      "market": "perp",
+      "month": "2022-05",
+      "requested": [
+        27522720,
+        27567360
+      ],
+      "rows": 44640,
+      "first": "2022-05-01T00:00Z",
+      "last": "2022-05-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2022-05.zip",
+          "sha256": "768bdbbd11b08d935b3753ecfee7f1e351a346c71b11cf68a4a51296d694f368"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-05.zip",
+          "sha256": "589544c8c2971e42d7b54d3d42c3dee01474b5bb8f03fe6884304b86af194e68"
+        }
+      ],
+      "local_sha256": "c52c8020a2e3e18c1b6d44d0baaa76b83cf66b66b51cd680bff11bf02ce9f926"
+    },
+    {
+      "market": "perp",
+      "month": "2022-06",
+      "requested": [
+        27567360,
+        27610560
+      ],
+      "rows": 43200,
+      "first": "2022-06-01T00:00Z",
+      "last": "2022-06-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2022-06.zip",
+          "sha256": "8587319eaf1b1f6d73fd34446acdecdc72c47b23ecfd2d88e2a6dd2a35470565"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-06.zip",
+          "sha256": "7a4aadc8beebd88105f564c1e4c6db4d2ba3d768638926429aa0b109643b440a"
+        }
+      ],
+      "local_sha256": "bee761576dce87564bb61ae14879e3a45f16a6067eeda45a9ab457493c16c8c2"
+    },
+    {
+      "market": "perp",
+      "month": "2022-07",
+      "requested": [
+        27610560,
+        27655200
+      ],
+      "rows": 44640,
+      "first": "2022-07-01T00:00Z",
+      "last": "2022-07-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2022-07.zip",
+          "sha256": "6fc45fa135a6be85679a6ab0b1268fbd1f8258079295cd134b9a4c535c6b6b65"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-07.zip",
+          "sha256": "35d2afc48289d0c9e75b311672aae21c6d635f62bb3836eb63694f554d39f1c6"
+        },
+        {
+          "url": "https://fapi.binance.com/fapi/v1/markPriceKlines",
+          "begin": "2022-07-31T00:00Z",
+          "end_exclusive": "2022-08-01T00:00Z",
+          "raw_pages_sha256": "87907aea68fa1dd2c0e06be8a16bce2823a9bf4b63682de93afe13c2d5dc8e4c",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "7f1c6793fed4eaea363416313d1360dd45483b62ff8285dbb069362a483bd04e"
+    },
+    {
+      "market": "perp",
+      "month": "2022-08",
+      "requested": [
+        27655200,
+        27699840
+      ],
+      "rows": 44640,
+      "first": "2022-08-01T00:00Z",
+      "last": "2022-08-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2022-08.zip",
+          "sha256": "806ee1d6efa856984fe79453d17f04c0fb5e447413fe828cbd3ec2df9a1f5fc4"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-08.zip",
+          "sha256": "fc15588d80e2fea766ce86906c5b7f1975f00a03637483f6606e26f1769a3675"
+        }
+      ],
+      "local_sha256": "7ffba2f68d8e084c26c249fabe4f214d20c41cb8f04d4592c6028d2042d0dff9"
+    },
+    {
+      "market": "perp",
+      "month": "2022-09",
+      "requested": [
+        27699840,
+        27743040
+      ],
+      "rows": 43200,
+      "first": "2022-09-01T00:00Z",
+      "last": "2022-09-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2022-09.zip",
+          "sha256": "fa1adecbe41b530c12f481882115511297ac7b78a9a7ae9d9d21b11c745649a4"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-09.zip",
+          "sha256": "cceb950dfd6858865cd76f0ccf2637a930f274e75ae031e17bb4575b4e681427"
+        }
+      ],
+      "local_sha256": "90666bc2db63e8313fe970f360a289684c750aca02587aac4f54887abecf217e"
+    },
+    {
+      "market": "perp",
+      "month": "2022-10",
+      "requested": [
+        27743040,
+        27787680
+      ],
+      "rows": 44640,
+      "first": "2022-10-01T00:00Z",
+      "last": "2022-10-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2022-10.zip",
+          "sha256": "0f2d2cd67b30ab186bf3db5a07acfe835f1d74335c6493c80e9e4f0598e29b2c"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-10.zip",
+          "sha256": "e6bba74c7ccb41dcd8a7ea1a65f40dc01de05e3128a265d77cd882898037780f"
+        },
+        {
+          "url": "https://fapi.binance.com/fapi/v1/markPriceKlines",
+          "begin": "2022-10-02T00:00Z",
+          "end_exclusive": "2022-10-03T00:00Z",
+          "raw_pages_sha256": "839c1345c7f6f5891ea660e847a5873236254a9b35f246b96c229422e94b2f78",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "247adbb4bed7edd29255718f9b88add39739485f75e577da5d96a237d19d2127"
+    },
+    {
+      "market": "perp",
+      "month": "2022-11",
+      "requested": [
+        27787680,
+        27830880
+      ],
+      "rows": 43200,
+      "first": "2022-11-01T00:00Z",
+      "last": "2022-11-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2022-11.zip",
+          "sha256": "96916aba47f230a9bc68cd3fd98d0d352e1fd8f23c16c515107c4d965a2067a3"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-11.zip",
+          "sha256": "da02544e804f995ad34dfd84f4cda4a8c62200fc465329817f2881d772689806"
+        }
+      ],
+      "local_sha256": "f04f4ed28411e00b8d005e854169c617942c0e190fcbdb9c4a10b75c448a7d8e"
+    },
+    {
+      "market": "perp",
+      "month": "2022-12",
+      "requested": [
+        27830880,
+        27875520
+      ],
+      "rows": 44640,
+      "first": "2022-12-01T00:00Z",
+      "last": "2022-12-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2022-12.zip",
+          "sha256": "0f4788019cdb29f4db7b03d9efefce099d7adf49c0daf70a144b814b292bf577"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2022-12.zip",
+          "sha256": "03fe4fa0293236aba29e603e4bafcb128c3703f82bc7ef59bb385eb165f0b58a"
+        }
+      ],
+      "local_sha256": "12da1fc776f40d72ab1b7766f37d96aeff255ccd16e6dcc6ea3af4795a1090d9"
+    },
+    {
+      "market": "perp",
+      "month": "2023-01",
+      "requested": [
+        27875520,
+        27920160
+      ],
+      "rows": 44640,
+      "first": "2023-01-01T00:00Z",
+      "last": "2023-01-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2023-01.zip",
+          "sha256": "b7b04483464b36c89f519bf35d6461d278c709577562108b6a00fb786b92e6a6"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2023-01.zip",
+          "sha256": "18abe5d64d97bf153d1d8f7f9b39f51c37454add602b6af8d51f267dd0f19094"
+        }
+      ],
+      "local_sha256": "44a0e9d1e33e27f9074ed1b0ef1bea1ee106e56f2b9cedd009bce1c6df33cfed"
+    },
+    {
+      "market": "perp",
+      "month": "2023-02",
+      "requested": [
+        27920160,
+        27960480
+      ],
+      "rows": 40320,
+      "first": "2023-02-01T00:00Z",
+      "last": "2023-02-28T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2023-02.zip",
+          "sha256": "b62ca5df57b1715109cb1fd57097529b28410fb36b0db5bd41dbefe7e070db68"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2023-02.zip",
+          "sha256": "f84b1b0c1524f381fadaaee37b7be4912cb21fe947106cf01d6a9f0248e38d78"
+        },
+        {
+          "url": "https://fapi.binance.com/fapi/v1/markPriceKlines",
+          "begin": "2023-02-24T00:00Z",
+          "end_exclusive": "2023-02-25T00:00Z",
+          "raw_pages_sha256": "d5e57953130b2eec4882a9235d32d64d17c068ac2843f0e1a2d413c121d64804",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "082c6f77f7ee855c8aa080b60a14fc90b42b339b1d47683805bf2bd9a3ded306"
+    },
+    {
+      "market": "perp",
+      "month": "2023-03",
+      "requested": [
+        27960480,
+        28005120
+      ],
+      "rows": 44640,
+      "first": "2023-03-01T00:00Z",
+      "last": "2023-03-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2023-03.zip",
+          "sha256": "1cb47aae71e941d3e9d333f9c96723eb35c8b4a7ec90e819c59a7c02f89b03bb"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2023-03.zip",
+          "sha256": "1debe8c9ac4d0e21ffb0715157bdb543577eff49ce0adf88793572ea48e4da65"
+        }
+      ],
+      "local_sha256": "f75e2a0098304eddc6926094951c0f0c44b5311378b5b2f7453c9e81e48e8c4f"
+    },
+    {
+      "market": "perp",
+      "month": "2023-04",
+      "requested": [
+        28005120,
+        28048320
+      ],
+      "rows": 43200,
+      "first": "2023-04-01T00:00Z",
+      "last": "2023-04-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2023-04.zip",
+          "sha256": "2c22e2e460bf0e41884bf71031eebf60224ba470b25777a4d17ddc9298390650"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2023-04.zip",
+          "sha256": "f5a84258e4f0f62715f0c671b4807cee77ae21c7f2a42a45238728567762db00"
+        }
+      ],
+      "local_sha256": "04c4e0fdd242b9d821083878eaa600edb0fa3e38f09c75a0e49e2096b19bd16d"
+    },
+    {
+      "market": "perp",
+      "month": "2023-05",
+      "requested": [
+        28048320,
+        28092960
+      ],
+      "rows": 44640,
+      "first": "2023-05-01T00:00Z",
+      "last": "2023-05-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2023-05.zip",
+          "sha256": "cf9e0ab390e3872ddb9d807ad161933a28e374e09dbee2b9addf659856d1e656"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2023-05.zip",
+          "sha256": "fa5ad18ee67b48ffde94a57c674900a7129c1f5078a3d82c02f4cd8ec3411e42"
+        }
+      ],
+      "local_sha256": "60cc951a6eb11fc216752fc674bc33da6bc55d7df04dcb7a9ef06d18604e1ec1"
+    },
+    {
+      "market": "perp",
+      "month": "2023-06",
+      "requested": [
+        28092960,
+        28136160
+      ],
+      "rows": 43200,
+      "first": "2023-06-01T00:00Z",
+      "last": "2023-06-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2023-06.zip",
+          "sha256": "8dac3fe301198e752b257817542a7ded393dbe00b604f67aba6bc0090778ae95"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2023-06.zip",
+          "sha256": "9e888715d55dc099083916b35e386f5d1002a1daedc62c5ac489b789f709cc28"
+        }
+      ],
+      "local_sha256": "3fec63162fb2ce0d729620aa433a3a04c183f19d3ef11733840a56c6b342d88b"
+    },
+    {
+      "market": "perp",
+      "month": "2023-07",
+      "requested": [
+        28136160,
+        28180800
+      ],
+      "rows": 44640,
+      "first": "2023-07-01T00:00Z",
+      "last": "2023-07-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2023-07.zip",
+          "sha256": "5cc84c767c9f4d1fa3cb3d33bd009a0b5e3a445e9c89ad2ef259c90b0365cbc3"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2023-07.zip",
+          "sha256": "0335045b48bb1409cafe0a2f01fb78f11537e7ac54ccc386bd674b1a5b0c857d"
+        }
+      ],
+      "local_sha256": "518332c490eb0f2f253a990ffeff2245db723d2d8dd759fddd1917c3f7f57279"
+    },
+    {
+      "market": "perp",
+      "month": "2023-08",
+      "requested": [
+        28180800,
+        28225440
+      ],
+      "rows": 44640,
+      "first": "2023-08-01T00:00Z",
+      "last": "2023-08-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2023-08.zip",
+          "sha256": "8d77e6f898fba3aa5bf643d128e0aaa1b722ea6881cd26a3d19088705117a1d7"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2023-08.zip",
+          "sha256": "f1724cafea417a0c5915d060428bf51ee1f5dd7c7db1b22dedbaf1649775f69d"
+        }
+      ],
+      "local_sha256": "94cd7f75cd7862e936812de99580e627d027364a2888e11e7d4c15b130d27a41"
+    },
+    {
+      "market": "perp",
+      "month": "2023-09",
+      "requested": [
+        28225440,
+        28268640
+      ],
+      "rows": 43200,
+      "first": "2023-09-01T00:00Z",
+      "last": "2023-09-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2023-09.zip",
+          "sha256": "ea43f6e612b54e165c47ea30955b8d9e825b1d3ad1846f12c03ad0f0fced9029"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2023-09.zip",
+          "sha256": "230cfd0e4356a816a4190428509ae938c47598985a39a55bc8f6149280304bc9"
+        }
+      ],
+      "local_sha256": "bb7d5153726976716c4607409cdc52e096764d3a3190638b76162fb4fe27f3f6"
+    },
+    {
+      "market": "perp",
+      "month": "2023-10",
+      "requested": [
+        28268640,
+        28313280
+      ],
+      "rows": 44640,
+      "first": "2023-10-01T00:00Z",
+      "last": "2023-10-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2023-10.zip",
+          "sha256": "153f1322695d16a12cab261b7798045323d9f893b19d35d95ffe94a62530b4de"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2023-10.zip",
+          "sha256": "515848caafbd72c51e60fada274af8fff339f74fb80fa9ca22e28e2837e2aaee"
+        }
+      ],
+      "local_sha256": "7a855bb570c14df387a37aa84e78ca015e214cc83c115fc015a841fe27ec4218"
+    },
+    {
+      "market": "perp",
+      "month": "2023-11",
+      "requested": [
+        28313280,
+        28356480
+      ],
+      "rows": 43200,
+      "first": "2023-11-01T00:00Z",
+      "last": "2023-11-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2023-11.zip",
+          "sha256": "63aa156170b2316927ae4c4928cc78866934a02b4bbc14c730b5fe4790383a80"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2023-11.zip",
+          "sha256": "15297e53a960de47f6880ad76f895b9c59573a546d1017c0c288b10434b2b01c"
+        }
+      ],
+      "local_sha256": "705235cb00e493cf41b095d62821846c34c051729bd29edbf32220148d6fb6b0"
+    },
+    {
+      "market": "perp",
+      "month": "2023-12",
+      "requested": [
+        28356480,
+        28401120
+      ],
+      "rows": 44640,
+      "first": "2023-12-01T00:00Z",
+      "last": "2023-12-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2023-12.zip",
+          "sha256": "947ea9b1c5dfa301f1d5ff89d28f3ee49bc73eef2cfa1f0dc4024048458eb60b"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2023-12.zip",
+          "sha256": "6c5f2473e4cbb328b7ec271c075c2203ae9b3eb23b53a2cf36325bcb2d0e3741"
+        }
+      ],
+      "local_sha256": "71817586e05802ad10f4889a60b61b1ce0994ed86ffaa0de67ba92f0530f94ef"
+    },
+    {
+      "market": "perp",
+      "month": "2024-01",
+      "requested": [
+        28401120,
+        28445760
+      ],
+      "rows": 44640,
+      "first": "2024-01-01T00:00Z",
+      "last": "2024-01-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-01.zip",
+          "sha256": "21eeac04a76a7a35b10467e5e752fb2f8cff77cdeb57df6b50a23ce8d69bb190"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2024-01.zip",
+          "sha256": "1607b1522928d2a698592019fef7c3fcc9bee2cd01674c72a27e7fc028fd66ca"
+        }
+      ],
+      "local_sha256": "217650a033bfd85ff1e060cc574a7eeae652bf5d2d17eb16f84657f57f5ba763"
+    },
+    {
+      "market": "perp",
+      "month": "2024-02",
+      "requested": [
+        28445760,
+        28487520
+      ],
+      "rows": 41760,
+      "first": "2024-02-01T00:00Z",
+      "last": "2024-02-29T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-02.zip",
+          "sha256": "1407acbf8ad99911bdf582805699b7e85fdbc346dbe12618ce8b6369f0d8058d"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2024-02.zip",
+          "sha256": "2e6f24f3bc92a7d241d5dbcfc79c54a0aa24b26ad12b4988f61a8c8d93e867fc"
+        }
+      ],
+      "local_sha256": "cd6f81d299257e3fbf6a9358742a0f2ed4588f752d595938aac163119df46627"
+    },
+    {
+      "market": "perp",
+      "month": "2024-03",
+      "requested": [
+        28487520,
+        28532160
+      ],
+      "rows": 44640,
+      "first": "2024-03-01T00:00Z",
+      "last": "2024-03-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-03.zip",
+          "sha256": "040b8e448e4243072b88b0d9908dfebed91bba943b75f4e831fa5337a2e1dab9"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2024-03.zip",
+          "sha256": "7efa90ed53f47100633253faf45838584d1b148081c57196abf0f884d8452986"
+        }
+      ],
+      "local_sha256": "4041b5a8adf9ce7132a24ff7000a5b800bcfb35aa05ce3038d86ecf30c82f706"
+    },
+    {
+      "market": "perp",
+      "month": "2024-04",
+      "requested": [
+        28532160,
+        28575360
+      ],
+      "rows": 43200,
+      "first": "2024-04-01T00:00Z",
+      "last": "2024-04-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-04.zip",
+          "sha256": "6a41f002da0c8e3f60bd46c841ea4ed766fb195764ad3b6b10e4f508d29c2eb7"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2024-04.zip",
+          "sha256": "b4d3961b62d727db532222b2dc4519a8e7d8ff4b1ebab1de37458568db132b4f"
+        }
+      ],
+      "local_sha256": "66145ac6b68c644ee3d4e4cd3db09193ba08100de889e90aef72554d7eef7d12"
+    },
+    {
+      "market": "perp",
+      "month": "2024-05",
+      "requested": [
+        28575360,
+        28620000
+      ],
+      "rows": 44640,
+      "first": "2024-05-01T00:00Z",
+      "last": "2024-05-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-05.zip",
+          "sha256": "42de617ed643def54b5a2c3fceb7cd2edec91aafaa01104a097b2ded5c5122d4"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2024-05.zip",
+          "sha256": "479435c79e0e56e3ded959ee47e3fb559720991732735211dd31c192c29924b3"
+        }
+      ],
+      "local_sha256": "243a3be89620dee78d753c4c34ddd511327d9465492ed6519489daf4b08c5454"
+    },
+    {
+      "market": "perp",
+      "month": "2024-06",
+      "requested": [
+        28620000,
+        28663200
+      ],
+      "rows": 43200,
+      "first": "2024-06-01T00:00Z",
+      "last": "2024-06-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-06.zip",
+          "sha256": "93499da4990fec5471bb0d73c91116e7d20a8b2697d7a4491665d6d1b8e85c85"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2024-06.zip",
+          "sha256": "98fdafee41a7a051c2a5a7fd750e4957adaa3efc24e64bde87e006bc72afcf68"
+        }
+      ],
+      "local_sha256": "05dca0a49eae7b3d99339bcf3bd4fceb4ede84322930db9bbad8992d225751d1"
+    },
+    {
+      "market": "perp",
+      "month": "2024-07",
+      "requested": [
+        28663200,
+        28707840
+      ],
+      "rows": 44640,
+      "first": "2024-07-01T00:00Z",
+      "last": "2024-07-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-07.zip",
+          "sha256": "97f9cd5104a33828c5c2d8d03a2796d600102ab88737d1c6da515b9609540c3c"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2024-07.zip",
+          "sha256": "2a5655b1b543306ead51639d3310e036c70c2655cbe36a7fa87299f8e39094ae"
+        }
+      ],
+      "local_sha256": "c6ccdba13d5aad5238cb81106cdf31cb83d8ef0aa929c0b29228e485e79adea2"
+    },
+    {
+      "market": "perp",
+      "month": "2024-08",
+      "requested": [
+        28707840,
+        28752480
+      ],
+      "rows": 44640,
+      "first": "2024-08-01T00:00Z",
+      "last": "2024-08-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-08.zip",
+          "sha256": "f69dbcebfd7108dc97825bd6c35d8d9a51745082f66617cb69de888e867e8e89"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2024-08.zip",
+          "sha256": "e5be12f99523a72726e7235ad024465cc283b1ebbe1904e16674e130f373c362"
+        },
+        {
+          "url": "https://fapi.binance.com/fapi/v1/markPriceKlines",
+          "begin": "2024-08-12T10:02Z",
+          "end_exclusive": "2024-08-12T10:04Z",
+          "raw_pages_sha256": "d6d64604e482b43c84e9a6de32d0804164d6d0d7bf505801410ca263d65bbfc0",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "b3abca10fa49d73c2d3fb92de9b684e24151be33056b6788eab773f601907d3e"
+    },
+    {
+      "market": "perp",
+      "month": "2024-09",
+      "requested": [
+        28752480,
+        28795680
+      ],
+      "rows": 43200,
+      "first": "2024-09-01T00:00Z",
+      "last": "2024-09-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-09.zip",
+          "sha256": "16fe2e13728236bfbd3efee99671612daadeea3b62dfd55d8874feae9faa4946"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2024-09.zip",
+          "sha256": "ce04d1a5f85a15a2bbef83236816d394ada0c4de8fe826b6b23cbc209c515f1a"
+        }
+      ],
+      "local_sha256": "12a37e22983c4600a39b5b3565124ee893beaa6f1f2894461178533b483a6440"
+    },
+    {
+      "market": "perp",
+      "month": "2024-10",
+      "requested": [
+        28795680,
+        28840320
+      ],
+      "rows": 44640,
+      "first": "2024-10-01T00:00Z",
+      "last": "2024-10-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-10.zip",
+          "sha256": "aa8c79ad120a8d870e23276d1ad5966f99f59bc0a1886ef5927a3808a5efee36"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2024-10.zip",
+          "sha256": "90aad4b8ab9fa46454d11ca5825e6688c57fa8813c93d6df3a7e49e7e92cc11a"
+        }
+      ],
+      "local_sha256": "53e30daf92c21bae9b6328fe408adb38067487e5cdf8d6459e9b4e00b0463062"
+    },
+    {
+      "market": "perp",
+      "month": "2024-11",
+      "requested": [
+        28840320,
+        28883520
+      ],
+      "rows": 43200,
+      "first": "2024-11-01T00:00Z",
+      "last": "2024-11-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-11.zip",
+          "sha256": "9c3dad038f4b043ec51d4200f57d15a0a07b3fc32b3ea3dca6a96543b9624941"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2024-11.zip",
+          "sha256": "e7087d29fee5643844a9fafb77c263a28b7f5dcca788d891081a8d73c76c6b82"
+        }
+      ],
+      "local_sha256": "5412ae11297c45cec7cff2bef0d7fc8790b59dbd0339d697e94af16e5d159f87"
+    },
+    {
+      "market": "perp",
+      "month": "2024-12",
+      "requested": [
+        28883520,
+        28928160
+      ],
+      "rows": 44640,
+      "first": "2024-12-01T00:00Z",
+      "last": "2024-12-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2024-12.zip",
+          "sha256": "bfce141d2a152c2b94d85b797fe18ebfa195fa0e6091a7ccc06663ae1309466f"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2024-12.zip",
+          "sha256": "e130a234850304431c747c6f832aae250586f953f015b92dbe4a51c4604d6a59"
+        }
+      ],
+      "local_sha256": "50fa96651bf6fe0c37131c938e2e25a5bb46ef693ec208a97df8d8b4af19887f"
+    },
+    {
+      "market": "perp",
+      "month": "2025-01",
+      "requested": [
+        28928160,
+        28972800
+      ],
+      "rows": 44640,
+      "first": "2025-01-01T00:00Z",
+      "last": "2025-01-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-01.zip",
+          "sha256": "b69ca5b2c2d1ae00d68d2790d09138cb2a44085ff19e0da5dc98b569ea7e489e"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2025-01.zip",
+          "sha256": "c061f32b85c72aa8e588882bfd2b884968cfdea45308b3b74f8fb3ff44d9fdc6"
+        }
+      ],
+      "local_sha256": "d59c7f9c46f7239841841a974b6ba140416d63d66f1ce1a0e635c417bc90376f"
+    },
+    {
+      "market": "perp",
+      "month": "2025-02",
+      "requested": [
+        28972800,
+        29013120
+      ],
+      "rows": 40320,
+      "first": "2025-02-01T00:00Z",
+      "last": "2025-02-28T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-02.zip",
+          "sha256": "d84ca981d06ee6491e16597f8d43955f62cab399a9f4b6efc2ee1b4d3a37f0fc"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2025-02.zip",
+          "sha256": "f541de26d9c2c0dbf259f3583bc505916c9cd993da0d62a26d556f79bfc91a94"
+        }
+      ],
+      "local_sha256": "4b19aa235b38b20843ea96c53d91293257a2476d442d79594c98c98141585981"
+    },
+    {
+      "market": "perp",
+      "month": "2025-03",
+      "requested": [
+        29013120,
+        29057760
+      ],
+      "rows": 44640,
+      "first": "2025-03-01T00:00Z",
+      "last": "2025-03-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-03.zip",
+          "sha256": "4837163333c9c9978255b8870a5a6de1bc48bd22a6c72fef54665a8d4e70b4df"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2025-03.zip",
+          "sha256": "5c5ee421ba6e062102de1860c89a52d9518633ec5e0c2a49e832744d6fae286d"
+        }
+      ],
+      "local_sha256": "755de0127588a45fad0d094eacbb81d283259c978b152ff7e545e5627bdd9d83"
+    },
+    {
+      "market": "perp",
+      "month": "2025-04",
+      "requested": [
+        29057760,
+        29100960
+      ],
+      "rows": 43200,
+      "first": "2025-04-01T00:00Z",
+      "last": "2025-04-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-04.zip",
+          "sha256": "87bca047ca7e8b1d27913091255018e121210276726c5aa445e85da6f56e2dcc"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2025-04.zip",
+          "sha256": "67ccab1f1585d297ec6985a197b47ddb45d325ed094525dbe432d19ea10f9e0a"
+        }
+      ],
+      "local_sha256": "a60274c12dd9397bda8827f5325a049907ad9da76d51fe87e80dfcc8bc7355de"
+    },
+    {
+      "market": "perp",
+      "month": "2025-05",
+      "requested": [
+        29100960,
+        29145600
+      ],
+      "rows": 44640,
+      "first": "2025-05-01T00:00Z",
+      "last": "2025-05-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-05.zip",
+          "sha256": "7acab7e40a74db53a2d6c35373ebe327eefa85b98f8c92fbe58755881e3841ee"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2025-05.zip",
+          "sha256": "33f9130e9d92c6774b8438d857e838df5db26e7308fcbb2a178722a021be6d0f"
+        }
+      ],
+      "local_sha256": "775243cf55410157b15b92dbc3350f3b26d66fcb69dec371d3d540f8f48020ac"
+    },
+    {
+      "market": "perp",
+      "month": "2025-06",
+      "requested": [
+        29145600,
+        29188800
+      ],
+      "rows": 43200,
+      "first": "2025-06-01T00:00Z",
+      "last": "2025-06-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-06.zip",
+          "sha256": "78872b32c4d0bbc2d89a0459539b90cff47de08a9a56fdf8d233943a32e78efc"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2025-06.zip",
+          "sha256": "ffae55c885010290cc9aa8faabfdc3b204f7a0671c59b77cb77844da11844501"
+        }
+      ],
+      "local_sha256": "b6eb3279b5df6e3d0d780028a667040ce7eeb904997cf71341a66e057b414cfe"
+    },
+    {
+      "market": "perp",
+      "month": "2025-07",
+      "requested": [
+        29188800,
+        29233440
+      ],
+      "rows": 44640,
+      "first": "2025-07-01T00:00Z",
+      "last": "2025-07-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-07.zip",
+          "sha256": "cf5fe0891c80e68d2d613eb5457100b7d886eee8cc913ccdd96ef45e757a5aaf"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2025-07.zip",
+          "sha256": "33eaa2e5fe002aacdd2656af3457186965325fde98a014d2cef754eb3ce849ad"
+        }
+      ],
+      "local_sha256": "b3893f30a8c897ce25dae2280226bd3d70b97a1a98cd75173adb11082a3d2fdd"
+    },
+    {
+      "market": "perp",
+      "month": "2025-08",
+      "requested": [
+        29233440,
+        29278080
+      ],
+      "rows": 44640,
+      "first": "2025-08-01T00:00Z",
+      "last": "2025-08-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-08.zip",
+          "sha256": "eaf41354fc1aa96eac94ee50b3fda603cd595f95030ebf30b2ab5bea7a4462c3"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2025-08.zip",
+          "sha256": "b52004debc432af8cc44cd98884cc7c94458346be8adb13950b44edf8b646f9b"
+        }
+      ],
+      "local_sha256": "55f941331f4d9d957eb9542725736d6b424085d6efe5aea8675d3d39e5e404cb"
+    },
+    {
+      "market": "perp",
+      "month": "2025-09",
+      "requested": [
+        29278080,
+        29321280
+      ],
+      "rows": 43200,
+      "first": "2025-09-01T00:00Z",
+      "last": "2025-09-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-09.zip",
+          "sha256": "c296ba45c215934e9750ca82846c7b5d14be661649d8e4423eac834cf57330dc"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2025-09.zip",
+          "sha256": "25b00a0726920d6a00b05fa6fe26966969964905f05ab917539b77a9066db5f1"
+        }
+      ],
+      "local_sha256": "dc5300c10d788ac9b7259bf47a7b4ded229088ea5143a713e7277e8d8f354689"
+    },
+    {
+      "market": "perp",
+      "month": "2025-10",
+      "requested": [
+        29321280,
+        29365920
+      ],
+      "rows": 44640,
+      "first": "2025-10-01T00:00Z",
+      "last": "2025-10-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-10.zip",
+          "sha256": "bb7f53350fe27b6d8e38b5856ffc43f9ecda9d568d5bf31d0db0cd011da7100f"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2025-10.zip",
+          "sha256": "628766a37dca06405268f2d4269598198d5c822aa4477a6804a192212ffa1f6e"
+        }
+      ],
+      "local_sha256": "0553fb557d57b58936a5116766527b3ae9ce74789777faf6e01f93765097dfeb"
+    },
+    {
+      "market": "perp",
+      "month": "2025-11",
+      "requested": [
+        29365920,
+        29409120
+      ],
+      "rows": 43200,
+      "first": "2025-11-01T00:00Z",
+      "last": "2025-11-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-11.zip",
+          "sha256": "981da0b054f99b959fe6245fb363336b46908d358f37251d59bad308f375bc54"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2025-11.zip",
+          "sha256": "1915d3d64c34b3b1e7309740091f39f525ff68ff543e7685518c0a0970636d66"
+        }
+      ],
+      "local_sha256": "688e03a80283019a9e25a41bcaf3b728dda42138ee30200a59a10371740b7799"
+    },
+    {
+      "market": "perp",
+      "month": "2025-12",
+      "requested": [
+        29409120,
+        29453760
+      ],
+      "rows": 44640,
+      "first": "2025-12-01T00:00Z",
+      "last": "2025-12-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2025-12.zip",
+          "sha256": "2d5b2e1887dac1dfe450010877de7203a72e19df7a771067b980bbb07ad3069c"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2025-12.zip",
+          "sha256": "e1ed1dcd4ed9e7cf174a1c2e04f50f04e4fe52c787836cde8f6fadd32f3aef30"
+        }
+      ],
+      "local_sha256": "35c3244987ce139e067fdc138cf40139f6e14238e7bae2e4c8b62bc7f64498b4"
+    },
+    {
+      "market": "perp",
+      "month": "2026-01",
+      "requested": [
+        29453760,
+        29498400
+      ],
+      "rows": 44640,
+      "first": "2026-01-01T00:00Z",
+      "last": "2026-01-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-01.zip",
+          "sha256": "58e9c620a6acda209d25766b3cf4262f3104649f5c26f247d933e0da8bb7946f"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-01.zip",
+          "sha256": "aa48fc9892158909320230708e8d04d8750b1b7b97c936bc926144ad28ec9021"
+        }
+      ],
+      "local_sha256": "98a308c205ae3dd6015814c15d64306359bf43a8f7e75bb918354c04b65d393b"
+    },
+    {
+      "market": "perp",
+      "month": "2026-02",
+      "requested": [
+        29498400,
+        29538720
+      ],
+      "rows": 40320,
+      "first": "2026-02-01T00:00Z",
+      "last": "2026-02-28T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-02.zip",
+          "sha256": "805626ad2dc5b704d52c211996d12e9e4b1be234998f3dba4b3d34ff79be0337"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-02.zip",
+          "sha256": "2205f17c1d774577a2aeeb1015787d9f966437eaf27090d477f16ae1bdddc4d1"
+        }
+      ],
+      "local_sha256": "0f900257342d6f3471bc886ba9a81d4336d01948c495725ead3a840739a6aa53"
+    },
+    {
+      "market": "perp",
+      "month": "2026-03",
+      "requested": [
+        29538720,
+        29583360
+      ],
+      "rows": 44640,
+      "first": "2026-03-01T00:00Z",
+      "last": "2026-03-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-03.zip",
+          "sha256": "c472a865f230bf1b5b17e124770a83c083144e3e11a115733288fb8f3e3b8baa"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-03.zip",
+          "sha256": "7731b4b15be1e59eb80422e7eee0067af124c42804c5e575e4cf5ed508d94687"
+        }
+      ],
+      "local_sha256": "3f05bc8e5f5650d8b07218e635aeffaf08328ac75aec61c52bc1b8f1ec22b97c"
+    },
+    {
+      "market": "perp",
+      "month": "2026-04",
+      "requested": [
+        29583360,
+        29626560
+      ],
+      "rows": 43200,
+      "first": "2026-04-01T00:00Z",
+      "last": "2026-04-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-04.zip",
+          "sha256": "515b86570f0c6924f6dc2cf90589d3db90f3de9c6bfd9a22dde0429995dc5405"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-04.zip",
+          "sha256": "a1655f959e24c73a010b949649d45fcb2854bb9e2f5fe8e998269eb6ad4585e4"
+        }
+      ],
+      "local_sha256": "ef7d6b5dd20955b7113dc8345d56e313b7cda70dc1684fee1d71032b5aeb6de7"
+    },
+    {
+      "market": "perp",
+      "month": "2026-05",
+      "requested": [
+        29626560,
+        29671200
+      ],
+      "rows": 44640,
+      "first": "2026-05-01T00:00Z",
+      "last": "2026-05-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-05.zip",
+          "sha256": "d91548e94220d5211bb32447cc4b604ee266d145f2092edc5ec613328cbbc20a"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-05.zip",
+          "sha256": "c9e4475e8762b4e52b899785deca52bceb0efb9bf08bd411b3147cd5e1da5e25"
+        }
+      ],
+      "local_sha256": "02f0d2f0bce0111270ab4ea5b68eadb2da6c25f3d277e32dc9e1284f1f496401"
+    },
+    {
+      "market": "perp",
+      "month": "2026-06",
+      "requested": [
+        29671200,
+        29714400
+      ],
+      "rows": 43200,
+      "first": "2026-06-01T00:00Z",
+      "last": "2026-06-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-06.zip",
+          "sha256": "9b214199eb5063585c7ed0f59ba19323326d68ac024b85106713989399204490"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-06.zip",
+          "sha256": "5d5d8b86efbe709e034409634347a161183e7c0df3854f8d96c9778dc1c923ba"
+        },
+        {
+          "url": "https://fapi.binance.com/fapi/v1/markPriceKlines",
+          "begin": "2026-06-29T00:00Z",
+          "end_exclusive": "2026-06-30T00:00Z",
+          "raw_pages_sha256": "d0a39a0a0a1b025ac930dc60ddbb67801e97d1d05ecc196b2230089e5fb6f13f",
+          "off_grid_rejected": []
+        }
+      ],
+      "local_sha256": "e976bb4a323db5117e5e9ae901d0ab6c57932bf4a2ebe4e85ffb8476f05918b2"
+    },
+    {
+      "market": "perp",
+      "month": "2026-07",
+      "requested": [
+        29714400,
+        29759040
+      ],
+      "rows": 44640,
+      "first": "2026-07-01T00:00Z",
+      "last": "2026-07-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-07.zip",
+          "sha256": "f18440bb58f0c7e1ff63cbb906132002877c4914540c8aebab920da6937cff73"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-07.zip",
+          "sha256": "5bb16a0707eef96d648480ab45943f25b27425154b2ccb881c200cfd51e594ed"
+        }
+      ],
+      "local_sha256": "d9fcca8610bbab5aeffed02811bcdb65c58513e0c361c11e56fd5efe0479b10e"
+    },
+    {
+      "market": "perp",
+      "month": "2026-08",
+      "requested": [
+        29759040,
+        29803680
+      ],
+      "rows": 44640,
+      "first": "2026-08-01T00:00Z",
+      "last": "2026-08-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-08.zip",
+          "sha256": "adfd0846ea580681aeb18a6bdf06660dcfcc1a7b6819ea2eecfc3c53240ec67a"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-08.zip",
+          "sha256": "3bd0556d903ce14f833ed58c78fd8d3309bc1a3804bb401c9fa2dd9d902f2c37"
+        }
+      ],
+      "local_sha256": "a9cb4fa6b838a65a85e47c89b91fbe1b8755e366fe5988cc04fcebe0af748838"
+    },
+    {
+      "market": "perp",
+      "month": "2026-09",
+      "requested": [
+        29803680,
+        29846880
+      ],
+      "rows": 43200,
+      "first": "2026-09-01T00:00Z",
+      "last": "2026-09-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-09.zip",
+          "sha256": "e1a821b5bf6b48d57da01c3e390b8a467a698155def5c18c2c63c0eb044a3247"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-09.zip",
+          "sha256": "68dfd75f32b99bd8019e914395d2a7d60d5c1a74a700fde9991bf19b0c39322e"
+        }
+      ],
+      "local_sha256": "13d7299215a54c79058363a8689d8b2535306807d04d00ed09d2ccb9e9d2b6bf"
+    },
+    {
+      "market": "perp",
+      "month": "2026-10",
+      "requested": [
+        29846880,
+        29891520
+      ],
+      "rows": 44640,
+      "first": "2026-10-01T00:00Z",
+      "last": "2026-10-31T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-10.zip",
+          "sha256": "da3ed73cd4316854f48567321752ddc53f976cc37c9ef1fa57c1230eb0e17fec"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-10.zip",
+          "sha256": "2c8f71e53dcb28d94deb310cff7544d4cebc033f2e4e6db77258ecd445acc31b"
+        }
+      ],
+      "local_sha256": "c12e9d9cbd9bec0898df652f0cdc19825c91618088ea9d056ed1380e2c9717c0"
+    },
+    {
+      "market": "perp",
+      "month": "2026-11",
+      "requested": [
+        29891520,
+        29934720
+      ],
+      "rows": 43200,
+      "first": "2026-11-01T00:00Z",
+      "last": "2026-11-30T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/klines/BTCUSDT/1m/BTCUSDT-1m-2026-11.zip",
+          "sha256": "601a5e0db52ffa41f6738fce8e43c55bf9f2f7dc27b23f2ecc30f49a106c2aba"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-11.zip",
+          "sha256": "cc59ba136a968abee4007114c5ed3a0d0fdb1dcdb18220fd9c6706d642d13247"
+        }
+      ],
+      "local_sha256": "696f5e59223dfc52a53df03d2e0053fb47fc6304ab6c52b75154eed1236a4493"
+    },
+    {
+      "market": "perp",
+      "month": "2026-12",
+      "requested": [
+        29934720,
+        29946240
+      ],
+      "rows": 11520,
+      "first": "2026-12-01T00:00Z",
+      "last": "2026-12-08T23:59Z",
+      "duplicates": {
+        "klines": 0,
+        "markPriceKlines": 0
+      },
+      "gaps_end_exclusive": {
+        "klines": [],
+        "markPriceKlines": []
+      },
+      "sources": [
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-01.zip",
+          "sha256": "6ba8499ddaae539e72e75a21d1b9598d5aff5f6cea5f3ceda640ba7c000e23d4"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-02.zip",
+          "sha256": "2ac6b316d1609b8d0a0c6a0f5737980439bfd661a83129505a18e08ca3086c5f"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-03.zip",
+          "sha256": "003f81bac0919478179573905ee629cb8562a64ad12fb6170dddb56b2943effa"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-04.zip",
+          "sha256": "bde913e67a3ba5c6a78b58db20c4832e7e300fa4d2578f2046fae94fa4eff205"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-05.zip",
+          "sha256": "6e3a61de0ea16628d60c2278d36963f2900bdf5bd0b385fa6e67241a950fee6a"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-06.zip",
+          "sha256": "9c00dd3daca5f7ae1160904cb3b445f0f866a49cc04ff3c5752417554c63cff3"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-07.zip",
+          "sha256": "dce2ca64388e5019ea6ad61dc1437f769948b69c29ededd49280b45c032a8593"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-08.zip",
+          "sha256": "9eb1014e67da97ce047a0a64b7e035a5c19c21ef987e77561f9f71cc93e7b201"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-12-01.zip",
+          "sha256": "5399971e6c8ab4c8491e582ae307872dd69c6f4fa4c400de95b56ca49b60a8be"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-12-02.zip",
+          "sha256": "0ff993109a9d3332a4fb4cfa8573c4985a8e3be14df0cd190e79599631f194f6"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-12-03.zip",
+          "sha256": "e2f52ca7837de7f28e54187831aff3fcdd0fb11c06336aa04d5fe1c3801d5fc2"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-12-04.zip",
+          "sha256": "d42b92ecaa655451211d89a38380877f7b536e6f4376aed938110aecd24ebab1"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-12-05.zip",
+          "sha256": "2b2cf7ea6833ab124937534b469a7c90c035114452a20f89d44a58ab168c2344"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-12-06.zip",
+          "sha256": "bdb433e8088b14840d513c63bd9755820b6e1931e40f5be3f5afdb9d0ceb425c"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-12-07.zip",
+          "sha256": "8b029b3b7d032b5c4be6b257be83424eb2d60e7bf82019ad6f95d9566aec1c11"
+        },
+        {
+          "url": "https://data.binance.vision/data/futures/um/daily/markPriceKlines/BTCUSDT/1m/BTCUSDT-1m-2026-12-08.zip",
+          "sha256": "0d7a46c5310f2fe48d7fb2c0ad26fcb34ecac4a0b364986de72c8907b7bbece8"
+        }
+      ],
+      "local_sha256": "a91b78bf562d226aff6006dffdbf64d70c3912f21153c6136a4f18cfaa6f7858"
+    }
+  ],
+  "id": "714c9b20addd4d71b6f5ec41f761e4533aa16ddf6ca2fd9c3c6698f7e334d3ab"
+}

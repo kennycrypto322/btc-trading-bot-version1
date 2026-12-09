@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools==82.0.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "btc-phase-one-trader"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.4.2", "pandas==3.0.1"]
+
+[project.scripts]
+trader = "trader.cli:main"
+
+[tool.setuptools]
+packages = ["trader"]
