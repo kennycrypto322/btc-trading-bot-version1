@@ -139,7 +139,7 @@ class History:
             stop = cutoffs[i+1] if i+1 < len(cutoffs) else self.boundary+1
             part = self.b[(self.b.index >= t) & (self.b.index < stop) & (self.b.regime >= 0)]
             matrix = np.array(forecasts[t]).reshape(6, 4, 3, 2).sum(axis=3).argmax(axis=2)
-            votes.loc[part.index] = matrix[part.regime.astype(int), part.state.astype(int)]
+            votes.loc[part.index] = matrix[part.regime.astype(int), part.state.astype(int)].astype("int8")
         self.samples["vote"] = votes.reindex(self.samples.t).to_numpy()
         models, attempts = {}, []
         for t in cutoffs:
