@@ -32,6 +32,16 @@
 
 **Basis point (bp)** means 0.01% of notional. **ATR** is the average true range, including gaps from the preceding close.
 
+**Calibration** compares predicted win probabilities to observed win rates. A 60% band is well calibrated if about 60 in 100 comparable trades win. A **Wilson interval** gives a range of plausible win rates from a finite count of winners and trades.
+
+**Brier score** measures probability error. For the six regimes, sum the squared differences between each probability and its observed 0 or 1 outcome, then average across forecasts. A perfect forecast scores zero.
+
+**Efficiency** is the absolute 24-bar log price move divided by the sum of the absolute one-bar log moves. A straight path scores one. **RMS volatility** is the square root of the mean squared log return over the stated window.
+
+**Taker-buy share** is the volume of BTC bought by traders crossing the spread divided by total traded BTC volume. A share of 0.55 means buyers initiated 55% of the volume.
+
+**Holdout** is the reserved final chronological **out-of-sample** period. **Ablation** compares versions differing by a single modeling feature. A **paired exit** applies a different exit to the same entry and BTC quantity.
+
 ## Loss and execution
 
 **Invalidation** is the price or condition at which the setup's premise fails. A **protective stop** instructs the simulator to exit at that level or the first available price beyond it.

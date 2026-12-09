@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "study": "phase1-bbf670646f50",
+  "freeze_sha256": "fc3ce1fac82b732743f84304b9a266564179fa7b5271857df195103d18d6c597",
+  "candidate": "A",
+  "walk": {
+    "passed": false,
+    "checks": {
+      "sample": false,
+      "net_without_five_best": false,
+      "stress_profitable": false,
+      "drawdown": true,
+      "profitable_years": false
+    },
+    "net_without_five_best": -270.7424391463242
+  },
+  "final": {
+    "passed": false,
+    "checks": {
+      "sample": false,
+      "net_without_five_best": false,
+      "stress_profitable": false,
+      "drawdown": true
+    },
+    "net_without_five_best": 0.0
+  },
+  "policy": "cash"
+}

@@ -69,6 +69,14 @@ class RiskAndExecution(unittest.TestCase):
         y = resolve(x, 1, 1, 99, 102, dict(self.zero, hold_minutes=1), "perp", 3)
         self.assertEqual(y.reason, "expiry")
 
+    def test_missing_minutes_leave_position_exposed_to_reopening_gap(self):
+        x = tape(t=(0,1,5,6))
+        x.open[2], x.low[2] = 96, 95
+        y = resolve(x,1,1,99,102,self.zero,"perp",6)
+        self.assertTrue(y.gap)
+        self.assertEqual((x.t[y.end],y.exit_ref,y.reason),(5,96,"stop"))
+        self.assertLess(15*y.net,-15)
+
     def test_slot_competition_and_single_fill(self):
         slot = Slot()
         o = {"id": "one", "planned_risk": 15}
